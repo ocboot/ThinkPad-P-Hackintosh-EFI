@@ -1,0 +1,91 @@
+{
+  "repo": "ThinkPad-P-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ThinkPad P",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ThinkPad P (10 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "thinkpad"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ThinkPad/P/P1 Gen 1 - X1 Extreme 1st Gen",
+      "slug": "thinkpad-p1-gen-1-x1-extreme-1st-gen-efi",
+      "title_en": "ThinkPad P1 Gen 1 - X1 Extreme 1st Gen",
+      "folder": "ThinkPad-P1-Gen-1-X1-Extreme-1st-Gen",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/P/P1 Gen 2 - X1 Extreme Gen 2",
+      "slug": "thinkpad-p1-gen-2-x1-extreme-gen-2-efi",
+      "title_en": "ThinkPad P1 Gen 2 - X1 Extreme Gen 2",
+      "folder": "ThinkPad-P1-Gen-2-X1-Extreme-Gen-2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/P/P1 Gen 3 - X1 Extreme Gen 3",
+      "slug": "thinkpad-p1-gen-3-x1-extreme-gen-3-efi",
+      "title_en": "ThinkPad P1 Gen 3 - X1 Extreme Gen 3",
+      "folder": "ThinkPad-P1-Gen-3-X1-Extreme-Gen-3",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/P/P15v Gen 1",
+      "slug": "thinkpad-p15v-gen-1-efi",
+      "title_en": "ThinkPad P15v Gen 1",
+      "folder": "ThinkPad-P15v-Gen-1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/P/P50",
+      "slug": "thinkpad-p50-efi",
+      "title_en": "ThinkPad P50",
+      "folder": "ThinkPad-P50",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/P/P51",
+      "slug": "thinkpad-p51-efi",
+      "title_en": "ThinkPad P51",
+      "folder": "ThinkPad-P51",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/P/P52",
+      "slug": "thinkpad-p52-efi",
+      "title_en": "ThinkPad P52",
+      "folder": "ThinkPad-P52",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/P/P52s",
+      "slug": "thinkpad-p52s-efi",
+      "title_en": "ThinkPad P52s",
+      "folder": "ThinkPad-P52s",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/P/P53",
+      "slug": "thinkpad-p53-efi",
+      "title_en": "ThinkPad P53",
+      "folder": "ThinkPad-P53",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/P/P71",
+      "slug": "thinkpad-p71-efi",
+      "title_en": "ThinkPad P71",
+      "folder": "ThinkPad-P71",
+      "version": "1.0.8"
+    }
+  ]
+}
